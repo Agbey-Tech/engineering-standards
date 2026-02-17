@@ -8,6 +8,8 @@ Use this checklist to track progress for each project. Copy to the project root 
 - [ ] Create `requirements/README.md` (final)
 - [ ] Finalize architecture (`docs/architecture.md`)
 - [ ] Finalize DB schema (`docs/schema.md` + `database/schema.sql`)
+- [ ] Finalize API design (`docs/api.md`)
+- [ ] Finalize project strcuture (`docs/structure.md`)
 
 ## Phase 1 — MVP Backend
 
