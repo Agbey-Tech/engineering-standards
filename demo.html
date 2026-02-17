@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Project Starter — Software Development Steps</title>
+    <style>
+      body {
+        font-family:
+          Inter,
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          "Helvetica Neue",
+          Arial;
+        line-height: 1.6;
+        color: #0b1220;
+        margin: 0;
+        padding: 0;
+        background: #f7f9fc;
+      }
+      .wrap {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 28px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 6px 24px rgba(12, 20, 40, 0.08);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 22px;
+        color: #4b0082;
+      }
+      p.lead {
+        margin: 0 0 18px;
+        color: #334155;
+      }
+      section {
+        margin: 18px 0;
+      }
+      ul {
+        margin: 8px 0 0 18px;
+      }
+      a {
+        color: #4b0082;
+        text-decoration: none;
+      }
+      a.file {
+        display: inline-block;
+        margin: 6px 0;
+        padding: 6px 10px;
+        background: #f2e9ff;
+        border-radius: 6px;
+      }
+      footer {
+        margin-top: 28px;
+        font-size: 13px;
+        color: #64748b;
+      }
+      .pill {
+        display: inline-block;
+        background: #eef2ff;
+        color: #3730a3;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-weight: 600;
+        margin-right: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Project Starter — Software Development Steps</h1>
+        <p class="lead">
+          A lightweight team reference for running client projects with Next.js
+          + TypeScript + Supabase. Copy templates, follow the checklist, and use
+          the AI prompts to accelerate each phase.
+        </p>
+        <div>
+          <span class="pill">Workflow</span><span class="pill">Templates</span>
+        </div>
+      </header>
+
+      <section>
+        <h2>How to use this repo</h2>
+        <ol>
+          <li>
+            Send `requirements/form.template.md` to your client and collect
+            answers.
+          </li>
+          <li>
+            Run the AI prompt in `requirements/README.template.md` to create
+            `requirements/README.md`.
+          </li>
+          <li>
+            Generate `docs/architecture.md`, `docs/schema.md`, and `docs/api.md`
+            using respective templates.
+          </li>
+          <li>
+            Copy `templates/project-todo.template.md` to the project and assign
+            owners & dates.
+          </li>
+          <li>
+            Use `prompts/ui-prompt.template.md` to produce a frontend prototype
+            or scaffold.
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Quick links</h2>
+        <div>
+          <a class="file" href="requirements/form.template.md"
+            >requirements/form.template.md</a
+          >
+          <a class="file" href="requirements/README.template.md"
+            >requirements/README.template.md</a
+          >
+          <a class="file" href="docs/architecture.template.md"
+            >docs/architecture.template.md</a
+          >
+          <a class="file" href="docs/schema.template.md"
+            >docs/schema.template.md</a
+          >
+          <a class="file" href="docs/api-design.template.md"
+            >docs/api-design.template.md</a
+          >
+          <a class="file" href="templates/project-todo.template.md"
+            >templates/project-todo.template.md</a
+          >
+        </div>
+      </section>
+
+      <section>
+        <h2>Master TODO (summary)</h2>
+        <ul>
+          <li>
+            <strong>Phase 0 — Planning:</strong> requirements, architecture,
+            schema
+          </li>
+          <li>
+            <strong>Phase 1 — Backend:</strong> provision Supabase, run schema,
+            implement services & tests
+          </li>
+          <li>
+            <strong>Phase 2 — Frontend:</strong> scaffold Next.js app, mock
+            data, integrate auth
+          </li>
+          <li>
+            <strong>Phase 3 — Launch:</strong> E2E tests, monitoring, backups,
+            final deploy
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Team norms</h2>
+        <ul>
+          <li>
+            Always generate docs from the finalized `requirements/README.md`
+            (single source of truth).
+          </li>
+          <li>
+            Services handle business logic; routes only handle HTTP, validation
+            and auth.
+          </li>
+          <li>
+            Use the JSON response standard:
+            <code>{ success: boolean, data?: any, error?: string }</code>
+          </li>
+          <li>
+            Keep UI color palette minimal (violet, black, white) for
+            professional consistency.
+          </li>
+        </ul>
+      </section>
+
+      <footer>
+        <div>Developed by ZiglaCity</div>
+        <div style="margin-top: 8px">
+          Repo: <a href="./README.md">README.md</a> • Templates:
+          <a href="./templates/USAGE.md">templates/USAGE.md</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
