@@ -32,4 +32,4 @@ Quick tips
 - Keep the `requirements/README.md` authoritative — other docs should be generated from it.
 - Use consistent response format for APIs: `{ success: boolean, data?: any, error?: string }`.
 
-BY: ZiglaCity
+BY: [ZiglaCity](https://github.com/ZiglaCity)
